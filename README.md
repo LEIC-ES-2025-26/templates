@@ -119,6 +119,18 @@ Example:
 </p>
 -->
 
+### Empirical Validation
+
+<!-- 
+Select persons from your app's target users and do one of the following: 
+ * 2-3 interviews, 
+ * or 8-12 surveys, 
+ * or 2-3 demos. 
+ 
+Collect the feedback and reflect it in the PBL, refining it, by reordering PBIs, adding new ones, etc. 
+
+-->
+
 
 ## Architecture and Design
 <!--
